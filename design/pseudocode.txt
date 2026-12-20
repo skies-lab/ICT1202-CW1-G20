@@ -18,4 +18,67 @@ START
         DISPLAY "Invalid bundle code input"
         STOP
     ENDIF
+   SWITCH bundle code
+
+        CASE 1:
+            SET bundle name = "Airtime UGX 1,000"
+            SET price = 1000
+            BREAK
+
+        CASE 2:
+            SET bundle name = "Airtime UGX 5,000"
+            SET price = 5000
+            BREAK
+
+        CASE 3:
+            SET bundle name = "Daily Data 500 MB"
+            SET price = 1500
+            BREAK
+
+        CASE 4:
+            SET bundle name = "Weekly Data 2 GB"
+            SET price = 5500
+            BREAK
+
+        CASE 5:
+            SET bundle name = "Monthly Data 10 GB"
+            SET price = 25000
+            BREAK
+
+        DEFAULT:
+            DISPLAY "Invalid bundle code. Enter 1, 2, 3, 4 or 5."
+            STOP
+
+    ENDSWITCH
+
+    INPUT quantity
+
+    IF quantity is not a valid whole number THEN
+        DISPLAY "Invalid quantity input"
+        STOP
+    ENDIF
+
+    IF quantity < 1 OR quantity > 5 THEN
+        DISPLAY "Quantity must be a whole number from 1 to 5."
+        STOP
+    ENDIF
+
+    CALCULATE amount paid = price * quantity
+
+    IF amount paid > 10000 THEN
+        CALCULATE bonus = amount paid * 10 / 100
+    ELSE
+        SET bonus = 0
+    ENDIF
+
+    CALCULATE total value = amount paid + bonus
+    DISPLAY receipt:
+        Bundle name
+        Quantity
+        Price per bundle
+        Amount paid
+        Bonus value
+        Total value received
+
+STOP
 
