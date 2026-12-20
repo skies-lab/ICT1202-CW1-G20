@@ -1,0 +1,21 @@
+PSEUDOCODE – MOBILE MONEY CHARGES
+START
+
+    DISPLAY program name
+    DISPLAY client business name
+    DISPLAY group number
+
+    DISPLAY available bundles:
+        1. Airtime – UGX 1,000
+        2. Airtime – UGX 5,000
+        3. Daily Data 500 MB – UGX 1,500
+        4. Weekly Data 2 GB – UGX 5,500
+        5. Monthly Data 10 GB – UGX 25,000
+
+    INPUT bundle code
+
+    IF bundle code is not a valid whole number THEN
+        DISPLAY "Invalid bundle code input"
+        STOP
+    ENDIF
+
