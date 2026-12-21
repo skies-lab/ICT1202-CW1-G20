@@ -1,0 +1,10 @@
+
+INPUT	PROCESING	OUTPUT
+Bundle code (1–5)	Checks whether the customer has entered a valid bundle code.	Displays an error message if the code is not valid.
+Quantity (1–5)	Checks whether the quantity entered is between 1 and 5.	Displays an error message if the quantity is outside the allowed range.
+Bundle code	Uses the code entered to find the bundle selected and its price.	Displays the name of the selected bundle.
+Bundle price and quantity	Multiplies the price of one bundle by the quantity selected.	Displays the bundle price and quantity purchased.
+Bundle price and quantity	Calculates the total amount the customer is supposed to pay.	Displays the amount paid in UGX.
+Amount paid	Checks whether the customer has paid more than UGX 10,000.	Determines whether the customer qualifies for a bonus.
+Amount paid	Calculates a 10% bonus if the amount paid is above UGX 10,000. If not, the bonus is zero.	Displays the bonus amount in UGX.
+Amount paid and bonus	Adds the bonus to the amount paid to get the final value.	Displays the total value of the purchase.
