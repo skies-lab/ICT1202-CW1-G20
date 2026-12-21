@@ -53,6 +53,88 @@ int main()
         printf("Error: Invalid bundle code input.\n");
         return 1;
     }
+    
+    switch (bundleCode)
+    {
+        case 1:
+            bundleName = "Airtime UGX 1,000";
+            price = AIRTIME_1000;
+            break;
+
+        case 2:
+            bundleName = "Airtime UGX 5,000";
+            price = AIRTIME_5000;
+            break;
+
+        case 3:
+            bundleName = "Daily Data 500 MB";
+            price = DAILY_DATA;
+            break;
+
+        case 4:
+            bundleName = "Weekly Data 2 GB";
+            price = WEEKLY_DATA;
+            break;
+
+        case 5:
+            bundleName = "Monthly Data 10 GB";
+            price = MONTHLY_DATA;
+            break;
+
+        default:
+            printf("Error: Invalid bundle code. ");
+            printf("Bundle code must be 1, 2, 3, 4 or 5.\n");
+            return 1;
+    }
+
+    
+    printf("Enter quantity (1 to 5): ");
+
+    if (scanf("%d", &quantity) != 1)
+    {
+        printf("Error: Invalid quantity input. ");
+        printf("Quantity must be a whole number from 1 to 5.\n");
+        return 1;
+    }
+
+    
+    if (quantity < MIN_QUANTITY || quantity > MAX_QUANTITY)
+    {
+        printf("Error: Quantity must be a whole number ");
+        printf("from 1 to 5.\n");
+        return 1;
+    }
+
+    
+    amountPaid = price * quantity;
+
+    
+    if (amountPaid > BONUS_THRESHOLD)
+    {
+        bonus = amountPaid * BONUS_PERCENTAGE / 100;
+    }
+    else
+    {
+        bonus = 0;
+    }
+
+    
+    totalValue = amountPaid + bonus;
+
+    
+    printf("\n********** TRANSACTION RECEIPT **********\n");
+
+    printf("Bundle: %s\n", bundleName);
+    printf("Quantity: %d\n", quantity);
+    printf("Price each: UGX %d\n", price);
+    printf("Amount paid: UGX %d\n", amountPaid);
+    printf("Bonus value: UGX %d\n", bonus);
+    printf("Total value received: UGX %d\n", totalValue);
+
+    printf("*******************************************\n");
+
+    return 0;
+}
 
     
 
