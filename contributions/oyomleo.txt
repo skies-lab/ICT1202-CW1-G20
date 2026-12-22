@@ -1,0 +1,10 @@
+NAME: OYOM LEO
+REG. NUMBER: VU-BBC-2607-3207-DAY
+ROLE: PSEUDOCODE
+What I produced:
+ - pseudocode for case10 versionD
+ - personal test row7oyomleo
+My main commits (short commit IDs):
+8b8079d ID for complete pseudocode
+8576a34 ID for my personal test
+
