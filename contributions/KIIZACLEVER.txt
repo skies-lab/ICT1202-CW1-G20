@@ -1,0 +1,9 @@
+NAME: KIIZA CLEVER
+REG. NUMBER: VU-BSF-2607-3542-DAY
+ROLE: CODE1
+What I produced:
+ - first part of the code for case10 versionD
+ - personal test row2KIIZACLEVER.png
+My main commits (short commit IDs):
+d7b9d3d ID for code
+3bafa8b ID for personal test
