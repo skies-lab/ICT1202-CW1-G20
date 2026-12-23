@@ -1,0 +1,23 @@
+DESIGN DECISIONS
+1. Use of named constants
+Decision: We chose to use named constants for the bundle prices, quantity limits, bonus percentage and bonus threshold.
+Reason: We did this to make the program easier to read and understand. It also makes it easier to update the values if there are any changes, without having to search through the whole program.
+2. Use of a switch statement
+Decision: We chose to use a switch statement to identify the bundle selected by the customer and get its correct price.
+Reason: Since each bundle has its own code and price, using a switch statement makes it easier to handle the different options without writing many separate conditions.
+3. Use of if statements for validation
+Decision: We decided to use if statements to check whether the customer has entered a correct bundle code and a quantity between 1 and 5.
+Reason: This helps us make sure that the customer enters the right information before the program continues with the calculations.
+4. Use of integer data types
+Decision: We chose to use the int data type for the prices, quantity, bonus and total amount.
+Reason: We used integers because all the money in this case is given in whole Uganda shillings. This means there is no need to use decimal numbers.
+5. Bonus calculation
+Decision: We decided that a customer should receive a 10% bonus if the amount paid is more than UGX 10,000.
+Reason: This is what the case requires. We also made sure that a customer who pays exactly UGX 10,000 does not receive a bonus because the amount must be greater than the threshold.
+6. Handling invalid input
+Decision: We decided that if a customer enters an invalid bundle code or quantity, the program should display an error message and stop.
+Reason: We did this to avoid making calculations with incorrect information. It also ensures that a purchase slip is not printed when the customer's input is invalid.
+7. Calculating the amounts separately
+Decision: We decided to calculate the amount paid, bonus and total value separately.
+Reason: This makes the calculations easier to follow and helps us check that each amount is correct before displaying the final purchase details.
+
