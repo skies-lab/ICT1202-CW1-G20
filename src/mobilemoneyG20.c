@@ -116,7 +116,6 @@ int main()
     totalValue = amountPaid + bonus;
 
 
-
     printf("\n********** TRANSACTION RECEIPT **********\n");
 
     printf("Bundle: %s\n", bundleName);
