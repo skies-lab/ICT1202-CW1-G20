@@ -1,0 +1,9 @@
+NAME: KAMULEGEYA JONATHAN
+REG. NUMBER:VU-BSF-2607-5604-DAY
+ROLE:DESIGN_DECISION
+What I produced:
+ - design decision for case10 version D
+ - personal test row4KAMULEGEYAJONATHAN
+My main commits (short commit IDs):
+ 54cc6c0 Commit ID for DESIGN_DECISION
+ d146d1f Commit ID for personal test
