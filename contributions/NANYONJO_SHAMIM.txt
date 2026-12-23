@@ -1,0 +1,11 @@
+NAME: NANYONJO SHAMIM
+REG. NUMBER: VU-BCD-2607-2534-DAY
+ROLE:Leader (pseudocode part1, readme.txt)
+What I produced:
+ - pseudocode part1 for case10 versionD
+ - personal test row4nanyonjoshamim
+My main commits (short commit IDs): 
+ 8dc3c85 Commit ID for pseudocode part1
+Commit 038d77b ID for my personal test
+Commit 13e29c3 fix typo PROCESSING in IPO table
+Commit 61a264d setup folders and starter file
